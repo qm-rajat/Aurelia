@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia",
+  "description": "Personal 3D AI companion studio with expressive real-time avatar, voice lip-sync, long-term memory, and conversation dataset training.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
